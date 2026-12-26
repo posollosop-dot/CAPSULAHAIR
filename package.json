@@ -1,0 +1,11 @@
+{
+  "name": "capsula-hair",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CAPSULA HAIR — салон красоты: каталог услуг, онлайн-запись, личный кабинет клиента, кабинет студии и Web Push.",
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "web-push": "^3.6.7"
+  }
+}
