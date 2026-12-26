@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://capsula-hair.vercel.app/sitemap.xml
+Sitemap: https://capsulahair.vercel.app/sitemap.xml

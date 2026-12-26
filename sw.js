@@ -1,5 +1,5 @@
 /* CAPSULA HAIR — service worker: Web Push + offline shell */
-const CACHE = 'capsula-hair-v3';
+const CACHE = 'capsula-hair-v4';
 const SHELL = ['/', '/index.html', '/assets/facade.jpg', '/assets/interior-1.jpg', '/assets/interior-2.jpg', '/manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
