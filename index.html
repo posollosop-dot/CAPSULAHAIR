@@ -909,6 +909,15 @@ footer b{font-family:var(--sans);color:var(--milk);font-size:15px}
 .ch-cta-ghost{color:var(--green2);border-color:#b7a77f}
 .ch-cta-ghost:hover{background:#f3ead9}
 .cab-auth-top{background:linear-gradient(135deg,#6d0f1a,#8a1420 55%,#4a3428)}
+
+/* CAPSULA mobile hero: фото целиком по ширине, текст под фото */
+@media(max-width:760px){
+  .ch-hero{display:block;min-height:0;background:#171210}
+  .ch-hero-photo{position:relative;inset:auto}
+  .ch-hero-photo img{width:100%;height:auto;object-fit:cover;object-position:center 35%}
+  .ch-hero-overlay{padding:30px 0 46px;background:linear-gradient(#241d1a,#171210)}
+  .ch-photo img{object-position:center 25%}
+}
 </style>
 </head>
 <body>
